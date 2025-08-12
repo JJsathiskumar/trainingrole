@@ -1,0 +1,7 @@
+---
+- name: ping module
+  ping:
+- name: copy sample text file
+  copy:
+   src: sample.txt
+   dest: /tmp/sample.txt
